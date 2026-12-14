@@ -1,0 +1,16 @@
+- auto version 
+- auto category - FX or generator 
+- auto canonical // daws
+- no internet sleaze 
+- no account
+- source code must be bundled 
+- midi usage must be described 
+- no open gl
+- auto gui / no gui
+- performance / expensive mode
+- static config 
+- author attribution 
+- network author attribution 
+- bit depth
+- packager must have uninstaller 
+- deps and libs must be sourced and attribute 
