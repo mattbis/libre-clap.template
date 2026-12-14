@@ -14,3 +14,4 @@
 - bit depth
 - packager must have uninstaller 
 - deps and libs must be sourced and attribute 
+- must use lib-cpp so silly allucation 
