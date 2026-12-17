@@ -1,3 +1,4 @@
+- template flavour ( basic template generator with gui - that uses available libraries ) 
 - auto version 
 - auto category - FX or generator 
 - auto canonical // daws
@@ -14,4 +15,4 @@
 - bit depth
 - packager must have uninstaller 
 - deps and libs must be sourced and attribute 
-- must use lib-cpp so silly allucation 
+- should use lib-cpp / lib-cmajor / lib-mjs for optimal code 
