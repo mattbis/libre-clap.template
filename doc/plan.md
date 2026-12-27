@@ -1,3 +1,4 @@
+zero compromise
 - template flavour ( basic template generator with gui - that uses available libraries ) 
 - auto version 
 - auto category - FX or generator 
@@ -16,3 +17,6 @@
 - packager must have uninstaller 
 - deps and libs must be sourced and attribute 
 - should use lib-cpp / lib-cmajor / lib-mjs for optimal code 
+- include metadata that is machine readable  for above conditions , not just a pdf or txt
+- must include pdf, or text file explaining what the **** it is
+- the name must include the type - otherwise with 10000 plugins you kinda forget what the **** it is! i dunno why people dont get this
