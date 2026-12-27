@@ -20,3 +20,4 @@ zero compromise
 - include metadata that is machine readable  for above conditions , not just a pdf or txt
 - must include pdf, or text file explaining what the **** it is
 - the name must include the type - otherwise with 10000 plugins you kinda forget what the **** it is! i dunno why people dont get this
+- build a huge type database - wire this into a menu system so authors can just do all requirements easily and not hand edit a ton of stuff
